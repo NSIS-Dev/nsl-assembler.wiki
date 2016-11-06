@@ -18,9 +18,8 @@ File(NSISDIR . "\\Includes\\LogicLib.nsh");
 // => File "$${NSISDIR}\Includes\LogicLib.nsh"
 ```
 
-**Example #1:**
-
-Unfortunately, they can't be mixed either
+Unfortunately, constants can't be mixed with strings either
+**Example #3:**
 
 ```cpp
 File("${NSISDIR}\\Includes\\LogicLib.nsh");
