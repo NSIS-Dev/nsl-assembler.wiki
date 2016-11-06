@@ -19,6 +19,7 @@ File(NSISDIR . "\\Includes\\LogicLib.nsh");
 ```
 
 Unfortunately, constants can't be mixed with strings either
+
 **Example #3:**
 
 ```cpp
